@@ -16,7 +16,11 @@ import (
 	"github.com/youthlin/wenlog/internal/consts"
 )
 
-const smtpTimeout = 10 * time.Second
+const (
+	smtpTimeout = 10 * time.Second
+	// 数据库附件可能较大，传输使用独立预算，避免被连接和认证耗时挤占。
+	smtpAttachmentTimeout = 2 * time.Minute
+)
 
 // Config 是 SMTP 配置。
 type Config struct {
@@ -46,17 +50,17 @@ func (c Config) Configured() bool {
 
 // Send 发送纯文本邮件。
 func (c Config) Send(to, subject, body string) error {
-	return c.send(to, buildMessage(c.From, to, subject, body))
+	return c.send(to, buildMessage(c.From, to, subject, body), smtpTimeout)
 }
 
 // SendWithAttachment 发送带附件的邮件。
 // filename 是附件显示名称，data 是附件内容。
 func (c Config) SendWithAttachment(to, subject, body, filename string, data []byte) error {
-	return c.send(to, buildMultipartMessage(c.From, to, subject, body, filename, data))
+	return c.send(to, buildMultipartMessage(c.From, to, subject, body, filename, data), smtpAttachmentTimeout)
 }
 
 // send 执行 SMTP 发送流程：连接、STARTTLS、认证、发送邮件内容。
-func (c Config) send(to, msg string) error {
+func (c Config) send(to, msg string, dataTimeout time.Duration) error {
 	if !c.Configured() {
 		return fmt.Errorf("SMTP 未配置")
 	}
@@ -67,7 +71,6 @@ func (c Config) send(to, msg string) error {
 		return err
 	}
 	defer conn.Close()
-	defer client.Quit()
 	_ = conn.SetDeadline(time.Now().Add(smtpTimeout))
 
 	if !c.implicitTLS() {
@@ -92,6 +95,8 @@ func (c Config) send(to, msg string) error {
 		return fmt.Errorf("设置收件人失败: %w", err)
 	}
 
+	// DATA 阶段另计时：普通邮件维持短超时，附件允许较慢的上传和服务端确认。
+	_ = conn.SetDeadline(time.Now().Add(dataTimeout))
 	w, err := client.Data()
 	if err != nil {
 		return fmt.Errorf("开始发送数据失败: %w", err)
@@ -104,6 +109,9 @@ func (c Config) send(to, msg string) error {
 		return fmt.Errorf("关闭邮件数据失败: %w", err)
 	}
 
+	// 邮件已获成功确认；结束会话仍使用短超时。失败时直接关闭连接，避免向未完成的 DATA 发送 QUIT。
+	_ = conn.SetDeadline(time.Now().Add(smtpTimeout))
+	_ = client.Quit()
 	return nil
 }
 
