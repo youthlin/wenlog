@@ -73,27 +73,34 @@ func publishScheduled(ctx context.Context, st *store.Store) {
 
 func autoBackupDB(ctx context.Context, st *store.Store) {
 	util.Go(ctx, func() {
+		var lastNext time.Time
+		disabledLogged := false
 		for {
 			enabled, hour, minute, keep := autoBackupSettings(ctx, st)
 			if !enabled {
-				slog.InfoContext(ctx, "定时自动备份数据库已关闭")
+				if !disabledLogged {
+					slog.InfoContext(ctx, "定时自动备份数据库已关闭")
+					disabledLogged = true
+				}
 				select {
-				case <-time.After(1 * time.Hour):
+				case <-time.After(time.Minute):
 				case <-ctx.Done():
 					return
 				}
 				continue
 			}
+			disabledLogged = false
+			loc := st.Timezone(ctx)
 			now := time.Now()
-			next := time.Date(now.Year(), now.Month(), now.Day(), hour, minute, 0, 0, now.Location())
-			if now.After(next) {
-				next = next.Add(24 * time.Hour)
-			}
+			next := nextAutoBackupAt(now, loc, hour, minute)
 			d := next.Sub(now)
-			slog.InfoContext(ctx, "下次定时自动备份数据库", slog.Time("at", next), slog.Duration("in", d))
+			if !next.Equal(lastNext) {
+				slog.InfoContext(ctx, "下次定时自动备份数据库", slog.Time("at", next), slog.Duration("in", d))
+				lastNext = next
+			}
 			wait := d
-			if wait > time.Hour {
-				wait = time.Hour
+			if wait > time.Minute {
+				wait = time.Minute
 			}
 			select {
 			case <-time.After(wait):
@@ -103,6 +110,12 @@ func autoBackupDB(ctx context.Context, st *store.Store) {
 			if wait < d {
 				continue
 			}
+			// 等待期间设置可能改变，执行前再核对时区和时间。
+			currentEnabled, currentHour, currentMinute, currentKeep := autoBackupSettings(ctx, st)
+			if !currentEnabled || currentHour != hour || currentMinute != minute || st.Timezone(ctx).String() != loc.String() {
+				continue
+			}
+			keep = currentKeep
 			path, err := st.BackupDB()
 			if err != nil {
 				slog.ErrorContext(ctx, "备份数据库失败", slog.Any("error", err))
@@ -158,7 +171,7 @@ func parseAutoBackupTime(value string) (hour int, minute int, ok bool) {
 func sendAutoBackupEmail(ctx context.Context, st *store.Store, path string) error {
 	settings, err := st.GetSettings(ctx, consts.SettingsAutoBackupEmailEnabled, consts.SettingsAutoBackupEmailTo,
 		consts.SettingsSMTPHost, consts.SettingsSMTPPort, consts.SettingsSMTPUser, consts.SettingsSMTPPassword,
-		consts.SettingsSMTPFrom, consts.SettingsSiteName, consts.SettingsSiteURL)
+		consts.SettingsSMTPFrom, consts.SettingsSiteName, consts.SettingsSiteURL, consts.SettingsSiteTimezone)
 	if err != nil {
 		return err
 	}
@@ -182,7 +195,7 @@ func sendAutoBackupEmail(ctx context.Context, st *store.Store, path string) erro
 	if siteName == "" {
 		siteName = consts.SettingsSiteNameDefault
 	}
-	now := time.Now()
+	now := time.Now().In(st.Timezone(ctx))
 	subject := fmt.Sprintf("%s - 数据库备份 %s", siteName, now.Format("2006-01-02 15:04"))
 	body := fmt.Sprintf("这是 %s 的数据库备份文件，备份时间：%s。", siteName, now.Format("2006-01-02 15:04:05"))
 	if siteURL := strings.TrimSpace(settings[consts.SettingsSiteURL]); siteURL != "" {
@@ -193,4 +206,14 @@ func sendAutoBackupEmail(ctx context.Context, st *store.Store, path string) erro
 	}
 	slog.InfoContext(ctx, "自动备份邮件发送成功", slog.String("path", path))
 	return nil
+}
+
+// nextAutoBackupAt 按站点所在日历安排每天的任务，跨夏令时不固定增加 24 小时。
+func nextAutoBackupAt(now time.Time, loc *time.Location, hour, minute int) time.Time {
+	localNow := now.In(loc)
+	next := time.Date(localNow.Year(), localNow.Month(), localNow.Day(), hour, minute, 0, 0, loc)
+	if !next.After(now) {
+		next = time.Date(localNow.Year(), localNow.Month(), localNow.Day()+1, hour, minute, 0, 0, loc)
+	}
+	return next
 }

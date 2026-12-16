@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: wenlog\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-26 20:31+0800\n"
+"POT-Creation-Date: 2026-12-16 11:28+0800\n"
 "Language: en_US\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -24,6 +24,10 @@ msgid "自动备份设置"
 msgstr "Automatic backup settings"
 
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:24
+msgid "执行时间按 %s 时区计算。"
+msgstr "The execution time uses the %s time zone."
+
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:25
 msgid ""
 "系统会按这里的时间每天自动创建数据库备份。默认每天 03:00 执行，保留最近 10 个"
 "备份。"
@@ -31,80 +35,81 @@ msgstr ""
 "The system will automatically create a database backup every day at the time "
 "set here. By default it runs at 03:00 and keeps the latest 10 backups."
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:27
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:28
 msgid "启用自动备份"
 msgstr "Enable automatic backups"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:29
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:30
 msgid "执行时间"
 msgstr "Run time"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:30
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:31
 msgid "保留数量"
 msgstr "Retention count"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:32
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:33
 msgid "通过邮件发送备份"
 msgstr "Send backups by email"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:33
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:44
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:34
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:45
 msgid "收件人邮箱"
 msgstr "Recipient email"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:34
-msgid "请先在 设置-常规-SMTP邮件设置 中配置好"
-msgstr "Please configure SMTP under Settings - General - SMTP email settings first."
-
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:35
+msgid "请先在 设置-常规-SMTP邮件设置 中配置好"
+msgstr ""
+"Please configure SMTP under Settings - General - SMTP email settings first."
+
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:36
 msgid "保存自动备份设置"
 msgstr "Save automatic backup settings"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:40
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:41
 msgid "邮件备份"
 msgstr "Email backup"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:41
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:42
 msgid "创建备份并通过邮件发送到指定邮箱。"
 msgstr "Create a backup and send it to the specified email address."
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:47
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:48
 msgid "备份并发送邮件"
 msgstr "Back up and send email"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:54
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:55
 msgid "备份列表"
 msgstr "Backup list"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:59
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:68
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:60
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:69
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_edit_files.gohtml:284
 msgid "文件名"
 msgstr "File"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:60
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:69
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:61
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:70
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_uploads.gohtml:11
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_uploads.gohtml:27
 msgid "大小"
 msgstr "Size"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:61
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:70
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:62
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:71
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_uploads.gohtml:11
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_uploads.gohtml:28
 msgid "时间"
 msgstr "Time"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:62
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:71
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:63
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:72
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_comments.gohtml:26
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_comments.gohtml:109
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_menus.gohtml:36
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_menus.gohtml:65
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_menus.gohtml:136
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:26
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:58
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:27
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:59
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_posts.gohtml:45
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_posts.gohtml:116
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_profile.gohtml:102
@@ -124,21 +129,21 @@ msgstr "Time"
 msgid "操作"
 msgstr "Actions"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:72
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:73
 msgid "确定要从该备份恢复吗？当前数据将被覆盖。"
 msgstr ""
 "Are you sure you want to restore from this backup? Current data will be "
 "overwritten."
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:75
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:76
 msgid "恢复"
 msgstr "Restore"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:77
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:78
 msgid "确定要删除此备份吗？"
 msgstr "Are you sure you want to delete this backup?"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:80
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_backup.gohtml:81
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_comments.gohtml:20
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_comments.gohtml:111
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_comments.gohtml:123
@@ -151,7 +156,7 @@ msgstr "Are you sure you want to delete this backup?"
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_terms.gohtml:114
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_themes.gohtml:88
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_uploads.gohtml:32
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_users.gohtml:41
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_users.gohtml:42
 msgid "删除"
 msgstr "Delete"
 
@@ -247,7 +252,7 @@ msgstr "Options"
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_comments.gohtml:69
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_comments.gohtml:93
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_dashboard.gohtml:132
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:59
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:60
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_post_edit.gohtml:53
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_posts.gohtml:117
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_themes.gohtml:82
@@ -258,7 +263,7 @@ msgstr "Edit"
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_base.gohtml:101
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_import.gohtml:81
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_import.gohtml:100
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:66
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:67
 msgid "设置"
 msgstr "Settings"
 
@@ -461,7 +466,7 @@ msgstr "Delete all selected comments?"
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_comments.gohtml:26
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_comments.gohtml:42
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_comments.gohtml:60
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:36
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:37
 msgid "作者"
 msgstr "Author"
 
@@ -730,7 +735,7 @@ msgid "加载中..."
 msgstr "Loading..."
 
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_edit_files.gohtml:176
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:48
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:49
 msgid "加载失败"
 msgstr "Loading failed"
 
@@ -1052,7 +1057,7 @@ msgid "当前插件未声明任何可配置选项。"
 msgstr "The current plugin does not declare any configurable options."
 
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugin_settings.gohtml:47
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:78
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:79
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_theme_options.gohtml:54
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_widgets.gohtml:83
 msgid "启用"
@@ -1097,11 +1102,11 @@ msgstr ""
 msgid "默认值：%s"
 msgstr "Default: %s"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:15
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:16
 msgid "插件管理"
 msgstr "Plugin management"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:16
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:17
 msgid ""
 "插件可以通过 action/filter 扩展站点能力，模板中使用 {{do_action}} 和 "
 "{{apply_filter}} 调用。启用或停用后会立即重载插件运行时和当前主题 hooks。"
@@ -1110,118 +1115,118 @@ msgstr ""
 "{{do_action}} and {{apply_filter}} in templates. Enabling or disabling a "
 "plugin immediately reloads the plugin runtime and the current theme hooks."
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:17
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:18
 msgid "当前启用"
 msgstr "Currently enabled"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:24
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:40
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:25
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:41
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_post_edit.gohtml:101
 msgid "状态"
 msgstr "Status"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:25
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:50
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:26
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:51
 msgid "能力"
 msgstr "Capabilities"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:36
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:37
 msgid "ID"
 msgstr "ID"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:37
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:38
 msgid "来源"
 msgstr "Source"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:42
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:43
 msgid "已启用"
 msgstr "Enabled"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:44
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:45
 msgid "已停用"
 msgstr "Disabled"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:46
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:47
 msgid "默认启用"
 msgstr "Enabled by default"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:47
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:48
 msgid "包含静态资源"
 msgstr "Includes static assets"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:51
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:52
 msgid "Actions"
 msgstr "Actions"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:52
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:53
 msgid "Filters"
 msgstr "Filters"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:53
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:54
 msgid "Lifecycle"
 msgstr "Lifecycle"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:54
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:55
 msgid "Widgets"
 msgstr "Widgets"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:55
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:56
 msgid "Options"
 msgstr "Options"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:60
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:61
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_themes.gohtml:83
 msgid "下载"
 msgstr "Download"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:62
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:63
 msgid "确定要停用插件「%s」吗？"
 msgstr "Are you sure you want to disable plugin \"%s\"?"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:64
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:65
 msgid "停用"
 msgstr "Disable"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:69
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:70
 msgid "重载"
 msgstr "Reload"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:71
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:72
 msgid "确定要卸载插件「%s」吗？会先执行停用和卸载生命周期，并删除插件目录。"
 msgstr ""
 "Are you sure you want to uninstall plugin \"%s\"? Deactivation and uninstall "
 "lifecycle hooks will run first, and the plugin directory will be deleted."
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:73
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:82
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:74
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:83
 msgid "卸载"
 msgstr "Uninstall"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:80
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:81
 msgid "确定要卸载插件「%s」吗？会执行卸载生命周期，并删除插件目录。"
 msgstr ""
 "Are you sure you want to uninstall plugin \"%s\"? The uninstall lifecycle "
 "hook will run, and the plugin directory will be deleted."
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:88
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:89
 msgid "暂无已安装插件。"
 msgstr "No installed plugins yet."
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:96
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:97
 msgid "上传插件包"
 msgstr "Upload plugin package"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:99
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:100
 msgid "上传插件包 (.zip)"
 msgstr "Upload plugin package (.zip)"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:100
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:101
 msgid "上传 .zip 格式的插件包来安装新插件。插件包需包含 plugin.yaml。"
 msgstr ""
 "Upload a .zip plugin package to install a new plugin. The package must "
 "include plugin.yaml."
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:101
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_plugins.gohtml:102
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_themes.gohtml:109
 msgid "上传并安装"
 msgstr "Upload and install"
@@ -2107,22 +2112,43 @@ msgid "保存日志级别"
 msgstr "Save log level"
 
 #: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:206
+msgid "时区设置"
+msgstr "Time zone settings"
+
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:209
+msgid "站点时区"
+msgstr "Site time zone"
+
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:213
+msgid ""
+"使用 IANA 时区名称。时间显示、发布时间输入和定时备份使用此时区；已有时间记录"
+"不变。默认 Asia/Shanghai。"
+msgstr ""
+"Use an IANA time zone name. Dates, publication time input and scheduled "
+"backups use this zone. Existing timestamps remain unchanged. The default is "
+"Asia/Shanghai."
+
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:214
+msgid "保存时区设置"
+msgstr "Save time zone settings"
+
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:219
 msgid "站点设置"
 msgstr "Site settings"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:209
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:222
 msgid "站点名称"
 msgstr "Site title"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:210
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:223
 msgid "站点描述"
 msgstr "Site description"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:211
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:224
 msgid "站点 Logo URL"
 msgstr "Site logo URL"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:212
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:225
 msgid ""
 "可选。设置后在主题 header 中显示 Logo 图片。可使用「文件管理」上传图片后复制"
 "链接。"
@@ -2130,11 +2156,11 @@ msgstr ""
 "Optional. When set, the logo image is shown in the theme header. You can "
 "upload an image from File Manager and copy its URL."
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:213
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:226
 msgid "文章固定链接结构"
 msgstr "Post permalink structure"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:214
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:227
 msgid ""
 "兼容常见 WordPress 占位符：%year% %monthnum% %day% %hour% %minute% %second% "
 "%post_id% %postname% %category% %author%。也允许夹杂固定文本，例如 /%year%"
@@ -2144,15 +2170,15 @@ msgstr ""
 "%hour% %minute% %second% %post_id% %postname% %category% %author%. Fixed "
 "text is also allowed, for example /%year%%post_id%.html."
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:216
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:229
 msgid "分类目录前缀"
 msgstr "Category prefix"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:217
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:230
 msgid "标签前缀"
 msgstr "Tag prefix"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:219
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:232
 msgid ""
 "例如可把分类目录从 /category/go 改成 /topics/go，把标签从 /tag/gin 改成 /"
 "labels/gin。"
@@ -2160,169 +2186,169 @@ msgstr ""
 "For example, you can change category URLs from /category/go to /topics/go, "
 "and tag URLs from /tag/gin to /labels/gin."
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:221
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:234
 msgid "列表分页数量"
 msgstr "Posts per page"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:222
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:235
 msgid "Feed 输出数量"
 msgstr "Feed size"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:225
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:238
 msgid "默认头像"
 msgstr "Default avatar"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:229
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:242
 msgid "神秘人士"
 msgstr "Mystery person"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:229
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:242
 msgid "通用的人物轮廓"
 msgstr "Generic person silhouette"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:234
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:247
 msgid "空白"
 msgstr "Blank"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:234
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:247
 msgid "透明图像"
 msgstr "Transparent image"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:239
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:252
 msgid "Cravatar 标志"
 msgstr "Cravatar logo"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:239
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:252
 msgid "默认服务标志"
 msgstr "Service default logo"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:244
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:257
 msgid "抽象图形"
 msgstr "Abstract pattern"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:244
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:249
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:254
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:259
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:264
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:257
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:262
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:267
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:272
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:277
 msgid "自动生成"
 msgstr "Generated"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:254
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:267
 msgid "小怪物"
 msgstr "Monster"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:259
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:272
 msgid "复古"
 msgstr "Retro"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:267
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:280
 msgid "当评论者或用户没有自定义 Cravatar 头像时，使用这里选择的默认头像样式。"
 msgstr ""
 "Use the selected default avatar style when a commenter or user has no custom "
 "Cravatar avatar."
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:269
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:282
 msgid "开放注册"
 msgstr "Registration"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:270
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:283
 msgid "允许前台注册"
 msgstr "Allow public registration"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:273
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:286
 msgid "开启后前台显示注册入口，新用户需先验证邮箱，完成后默认为订阅者角色。"
 msgstr ""
 "When enabled, the front end shows a registration entry. New users must "
 "verify their email first and will be assigned the subscriber role by default."
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:275
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:288
 msgid "开放注册需要先配置 SMTP 邮件设置，否则无法发送邮箱验证邮件。"
 msgstr ""
 "Public registration requires SMTP settings to be configured first; otherwise "
 "verification emails cannot be sent."
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:277
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:290
 msgid "保存站点设置"
 msgstr "Save site settings"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:282
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:295
 msgid "SMTP 邮件设置"
 msgstr "SMTP settings"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:285
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:298
 msgid "配置 SMTP 后可使用忘记密码等邮件功能。留空则禁用邮件发送。"
 msgstr ""
 "After configuring SMTP, email features like password reset become available. "
 "Leave it blank to disable email sending."
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:286
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:299
 msgid "SMTP 服务器"
 msgstr "SMTP server"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:287
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:300
 msgid "SMTP 端口"
 msgstr "SMTP port"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:288
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:301
 msgid "SMTP 用户名"
 msgstr "SMTP username"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:289
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:302
 msgid "SMTP 密码"
 msgstr "SMTP password"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:289
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:302
 msgid "留空则不修改"
 msgstr "Leave blank to keep unchanged"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:290
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:303
 msgid "发件人地址"
 msgstr "Sender address"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:291
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:304
 msgid "站点 URL"
 msgstr "Site URL"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:292
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:305
 msgid "用于生成重置密码等邮件中的链接。留空则自动从请求推断。"
 msgstr ""
 "Used to generate links in emails such as password resets. Leave blank to "
 "infer it automatically from the request."
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:293
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:306
 msgid "测试收件人"
 msgstr "Test recipient"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:294
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:307
 msgid "测试前会先保存上方 SMTP 设置。"
 msgstr "The SMTP settings above will be saved before sending the test."
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:295
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:308
 msgid "保存 SMTP 设置"
 msgstr "Save SMTP settings"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:295
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:308
 msgid "发送测试邮件"
 msgstr "Send test email"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:300
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:313
 msgid "会话设置"
 msgstr "Session settings"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:303
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:316
 #, fuzzy
 msgid "已配置自定义 Session Secret。重新生成后所有登录用户都需要重新登录。"
 msgstr "Session secret updated. All logged-in users must sign in again."
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:303
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:316
 #, fuzzy
 msgid ""
 "当前仍在使用默认或环境变量提供的 Session Secret。重新生成后所有登录用户都需要"
 "重新登录。"
 msgstr "Session secret updated. All logged-in users must sign in again."
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:304
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_settings.gohtml:317
 #, fuzzy
 msgid "重新生成 Session Secret"
 msgstr "New Session Secret"
@@ -2567,19 +2593,19 @@ msgstr "Registered at"
 msgid "未设置显示名"
 msgstr "No display name set"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_users.gohtml:37
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_users.gohtml:38
 msgid "不能在用户管理中删除自己"
 msgstr "You cannot delete yourself in User Management"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_users.gohtml:39
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_users.gohtml:40
 msgid "确认删除该用户?"
 msgstr "Are you sure you want to delete this user?"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_users.gohtml:47
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_users.gohtml:48
 msgid "暂无用户"
 msgstr "No users yet"
 
-#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_users.gohtml:53
+#: /data00/home/youthlin.chen/go/src/github.com/youthlin/wenlog/web/templates/admin_users.gohtml:54
 msgid "共 %d 位用户"
 msgid_plural "共 %d 位用户"
 msgstr[0] "%d user"
@@ -2826,27 +2852,27 @@ msgstr "Current administrators:\n"
 msgid "未分类"
 msgstr "Uncategorized"
 
-#: internal/handler/admin.go:296
+#: internal/handler/admin.go:298
 msgid "未找到"
 msgstr "Not found"
 
-#: internal/handler/admin.go:309
+#: internal/handler/admin.go:311
 msgid "服务器错误"
 msgstr "Server error"
 
-#: internal/handler/admin.go:342
+#: internal/handler/admin.go:344
 msgid "用户名不能为空"
 msgstr "Username cannot be empty."
 
-#: internal/handler/admin.go:345
+#: internal/handler/admin.go:347
 msgid "用户名仅支持字母、数字、下划线和连字符，长度 2-32 个字符"
 msgstr ""
 "Username must be 2-32 characters, using only letters, digits, underscores, "
 "and hyphens.Page slug may only contain letters, numbers, dots, underscores, "
 "and hyphens, and must start with a letter or number."
 
-#: internal/handler/admin_backup.go:23 internal/handler/admin_backup.go:187
-#: internal/handler/admin_backup.go:199
+#: internal/handler/admin_backup.go:23 internal/handler/admin_backup.go:188
+#: internal/handler/admin_backup.go:200
 msgid "数据库备份"
 msgstr "Database backup"
 
@@ -2867,72 +2893,72 @@ msgstr "Please enter a recipient email address."
 msgid "读取备份文件失败: %v"
 msgstr "Failed to read backup file: %v"
 
-#: internal/handler/admin_backup.go:81 internal/handler/admin_backup.go:118
+#: internal/handler/admin_backup.go:81 internal/handler/admin_backup.go:119
 msgid "SMTP 未配置，请先在设置中配置邮件服务"
 msgstr ""
 "SMTP is not configured. Please configure email service in Settings first."
 
-#: internal/handler/admin_backup.go:87
+#: internal/handler/admin_backup.go:88
 #, c-format
 msgid "%s - 数据库备份 %s"
 msgstr "%s - Database Backup %s"
 
-#: internal/handler/admin_backup.go:88
+#: internal/handler/admin_backup.go:89
 #, c-format
 msgid "这是 %s 的数据库备份文件，备份时间：%s。"
 msgstr "This is a database backup for %s, created at %s."
 
-#: internal/handler/admin_backup.go:92
+#: internal/handler/admin_backup.go:93
 msgid "邮件发送失败: %v"
 msgstr "Failed to send email: %v"
 
-#: internal/handler/admin_backup.go:96
+#: internal/handler/admin_backup.go:97
 #, c-format
 msgid "备份已发送到 %s"
 msgstr "Backup has been sent to %s"
 
-#: internal/handler/admin_backup.go:105
+#: internal/handler/admin_backup.go:106
 msgid "自动备份时间不合法"
 msgstr "Invalid automatic backup time."
 
-#: internal/handler/admin_backup.go:114
+#: internal/handler/admin_backup.go:115
 msgid "请输入有效的收件人邮箱"
 msgstr "Please enter a valid recipient email address."
 
-#: internal/handler/admin_backup.go:135
+#: internal/handler/admin_backup.go:136
 msgid "自动备份设置已保存"
 msgstr "Automatic backup settings saved."
 
-#: internal/handler/admin_backup.go:143
+#: internal/handler/admin_backup.go:144
 msgid "请选择要恢复的备份文件"
 msgstr "Please choose a backup file to restore."
 
-#: internal/handler/admin_backup.go:150
+#: internal/handler/admin_backup.go:151
 msgid "无效的备份文件名"
 msgstr "Invalid backup file name."
 
-#: internal/handler/admin_backup.go:156
+#: internal/handler/admin_backup.go:157
 msgid "备份文件不存在"
 msgstr "Backup file does not exist."
 
-#: internal/handler/admin_backup.go:161
+#: internal/handler/admin_backup.go:162
 msgid "恢复失败: %v"
 msgstr "Restore failed: %v"
 
-#: internal/handler/admin_backup.go:165
+#: internal/handler/admin_backup.go:166
 #, c-format
 msgid "数据库已从 %s 恢复成功"
 msgstr "Database was successfully restored from %s"
 
-#: internal/handler/admin_backup.go:173
+#: internal/handler/admin_backup.go:174
 msgid "请指定要删除的备份文件"
 msgstr "Please specify the backup file to delete."
 
-#: internal/handler/admin_backup.go:178
+#: internal/handler/admin_backup.go:179
 msgid "删除失败: %v"
 msgstr "Delete failed: %v"
 
-#: internal/handler/admin_backup.go:182
+#: internal/handler/admin_backup.go:183
 #, c-format
 msgid "备份文件 %s 已删除"
 msgstr "Backup file %s deleted"
@@ -3466,11 +3492,15 @@ msgstr "General settings"
 msgid "开发设置"
 msgstr "Developer settings"
 
-#: internal/handler/admin_settings.go:193
+#: internal/handler/admin_settings.go:143
+msgid "时区设置已保存。"
+msgstr "Time zone settings saved."
+
+#: internal/handler/admin_settings.go:197
 msgid "模板已重新解析。"
 msgstr "Templates reloaded."
 
-#: internal/handler/admin_settings.go:196
+#: internal/handler/admin_settings.go:200
 msgid ""
 "已切换到本地模板 hot 模式；若 `web/templates` 已存在，则会直接复用现有文件，"
 "不覆盖你的改动。"
@@ -3478,13 +3508,13 @@ msgstr ""
 "Switched to local template hot mode. If `web/templates` already exists, the "
 "existing files are reused without overwriting your changes."
 
-#: internal/handler/admin_settings.go:199
+#: internal/handler/admin_settings.go:203
 msgid "已切回使用内嵌模板资源；本地模板目录会保留在磁盘上。"
 msgstr ""
 "Switched back to embedded templates. The local `web/templates` directory "
 "remains on disk."
 
-#: internal/handler/admin_settings.go:202
+#: internal/handler/admin_settings.go:206
 msgid ""
 "已切换到本地资源 hot 模式；若 `web/assets` 已存在，则会直接复用现有文件，不覆"
 "盖你的改动。"
@@ -3492,13 +3522,13 @@ msgstr ""
 "Switched to local asset hot mode. If `web/assets` already exists, the "
 "existing files are reused without overwriting your changes."
 
-#: internal/handler/admin_settings.go:205
+#: internal/handler/admin_settings.go:209
 msgid "已切回使用内嵌资源文件；本地资源目录会保留在磁盘上。"
 msgstr ""
 "Switched back to embedded assets. The local `web/assets` directory remains "
 "on disk."
 
-#: internal/handler/admin_settings.go:208
+#: internal/handler/admin_settings.go:212
 msgid ""
 "已切换到本地翻译资源 hot 模式；若 `web/i18n` 已存在，则会直接复用现有文件，不"
 "覆盖你的改动。"
@@ -3506,114 +3536,114 @@ msgstr ""
 "Switched to local translation hot mode. If `web/i18n` already exists, the "
 "existing files are reused without overwriting your changes."
 
-#: internal/handler/admin_settings.go:211
+#: internal/handler/admin_settings.go:215
 msgid "已切回使用内嵌翻译资源；本地翻译目录会保留在磁盘上。"
 msgstr ""
 "Switched back to embedded translations. The local `web/i18n` directory "
 "remains on disk."
 
-#: internal/handler/admin_settings.go:214
+#: internal/handler/admin_settings.go:218
 msgid "SMTP 设置已保存。"
 msgstr "SMTP settings saved."
 
-#: internal/handler/admin_settings.go:217
+#: internal/handler/admin_settings.go:221
 msgid "测试邮件已发送，请检查收件箱。"
 msgstr "Test email sent. Please check your inbox."
 
-#: internal/handler/admin_settings.go:220
+#: internal/handler/admin_settings.go:224
 msgid "Metrics Basic Auth 密码已保存。"
 msgstr "Metrics Basic Auth password saved."
 
-#: internal/handler/admin_settings.go:223
+#: internal/handler/admin_settings.go:227
 msgid "SQL 调试设置已保存。"
 msgstr "SQL debug settings saved."
 
-#: internal/handler/admin_settings.go:226
+#: internal/handler/admin_settings.go:230
 msgid "日志级别已保存并立即生效。"
 msgstr "Log level saved and applied immediately."
 
-#: internal/handler/admin_settings.go:229
+#: internal/handler/admin_settings.go:233
 msgid "更新设置已保存。"
 msgstr "Update settings saved."
 
-#: internal/handler/admin_settings.go:232
+#: internal/handler/admin_settings.go:236
 msgid "更新日志已清空。"
 msgstr "Update log cleared."
 
-#: internal/handler/admin_settings.go:235
+#: internal/handler/admin_settings.go:239
 msgid "主题已重载。"
 msgstr "Theme reloaded."
 
-#: internal/handler/admin_settings.go:238
+#: internal/handler/admin_settings.go:242
 msgid "插件资源已重载。"
 msgstr "Plugin resources reloaded."
 
-#: internal/handler/admin_settings.go:241
+#: internal/handler/admin_settings.go:245
 msgid "后台更新已启动，请稍等片刻后刷新页面确认版本。"
 msgstr ""
 "Background update started. Please wait a moment, then refresh the page to "
 "confirm the version."
 
-#: internal/handler/admin_settings.go:244
+#: internal/handler/admin_settings.go:248
 #, fuzzy
 msgid "后台更新正在进行中，请稍后刷新页面确认版本。"
 msgstr ""
 "Background update started. Please wait a moment, then refresh the page to "
 "confirm the version."
 
-#: internal/handler/admin_settings.go:247
+#: internal/handler/admin_settings.go:251
 msgid "后台更新正在进行中，暂时不能清空更新日志。"
 msgstr "The update log cannot be cleared while a background update is running."
 
-#: internal/handler/admin_settings.go:250
+#: internal/handler/admin_settings.go:254
 msgid "开放注册需要先配置 SMTP 邮件设置。"
 msgstr "Public registration requires SMTP settings to be configured first."
 
-#: internal/handler/admin_settings.go:701
+#: internal/handler/admin_settings.go:705
 msgid "下载镜像地址不合法，请填写 https 地址。"
 msgstr "The download mirror URL is invalid. Please enter an HTTPS URL."
 
-#: internal/handler/admin_settings.go:975
+#: internal/handler/admin_settings.go:979
 #, c-format
 msgid "固定链接结构不合法: %s"
 msgstr "Invalid permalink structure: %s"
 
-#: internal/handler/admin_settings.go:982
+#: internal/handler/admin_settings.go:986
 #, c-format
 msgid "分类目录前缀不合法: %s"
 msgstr "Invalid category prefix: %s"
 
-#: internal/handler/admin_settings.go:990
+#: internal/handler/admin_settings.go:994
 #, c-format
 msgid "标签前缀不合法: %s"
 msgstr "Invalid tag prefix: %s"
 
-#: internal/handler/admin_settings.go:1000
+#: internal/handler/admin_settings.go:1004
 msgid "分类目录前缀和标签前缀不能相同。"
 msgstr "Category prefix and tag prefix cannot be the same."
 
-#: internal/handler/admin_settings.go:1024
+#: internal/handler/admin_settings.go:1028
 msgid "Metrics Basic Auth 密码至少需要 12 个字符。"
 msgstr "Metrics Basic Auth password must be at least 12 characters long."
 
-#: internal/handler/admin_settings.go:1109
+#: internal/handler/admin_settings.go:1113
 msgid "测试收件人不能为空。"
 msgstr "Test recipient cannot be empty."
 
-#: internal/handler/admin_settings.go:1115
+#: internal/handler/admin_settings.go:1119
 msgid "测试收件人邮箱格式不正确。"
 msgstr "Invalid test recipient email address."
 
-#: internal/handler/admin_settings.go:1123
+#: internal/handler/admin_settings.go:1127
 msgid "SMTP 未配置完整，请填写服务器、端口和发件人地址。"
 msgstr "SMTP is incomplete. Please fill in server, port, and sender address."
 
-#: internal/handler/admin_settings.go:1130
+#: internal/handler/admin_settings.go:1134
 #, c-format
 msgid "[%s] SMTP 测试邮件"
 msgstr "[%s] SMTP test email"
 
-#: internal/handler/admin_settings.go:1131
+#: internal/handler/admin_settings.go:1135
 #, c-format
 msgid ""
 "这是一封来自 %s 的 SMTP 测试邮件。\n"
@@ -3624,118 +3654,118 @@ msgstr ""
 "\n"
 "If you received this email, the SMTP configuration is working.\n"
 
-#: internal/handler/admin_settings.go:1135
+#: internal/handler/admin_settings.go:1139
 #, c-format
 msgid "测试邮件发送失败: %s"
 msgstr "Failed to send test email: %s"
 
-#: internal/handler/admin_settings.go:1161
+#: internal/handler/admin_settings.go:1165
 msgid "当前不是热更新模式，不能重新解析模板。"
 msgstr "Template reload is unavailable because hot mode is not enabled."
 
-#: internal/handler/admin_settings.go:1167
+#: internal/handler/admin_settings.go:1171
 #, c-format
 msgid "重新解析模板失败: %s"
 msgstr "Failed to reload templates: %s"
 
-#: internal/handler/admin_settings.go:1179
+#: internal/handler/admin_settings.go:1183
 msgid "当前模板渲染器不可用。"
 msgstr "Template renderer is unavailable."
 
-#: internal/handler/admin_settings.go:1185
+#: internal/handler/admin_settings.go:1189
 msgid "当前已经是 hot 模式，无需再次释放模板。"
 msgstr "Already in hot mode. No need to extract templates again."
 
-#: internal/handler/admin_settings.go:1192
+#: internal/handler/admin_settings.go:1196
 #, c-format
 msgid "切换到本地模板失败: %s"
 msgstr "Failed to switch to local templates: %s"
 
-#: internal/handler/admin_settings.go:1201
+#: internal/handler/admin_settings.go:1205
 #, c-format
 msgid "释放模板文件失败: %s"
 msgstr "Failed to extract templates: %s"
 
-#: internal/handler/admin_settings.go:1213
+#: internal/handler/admin_settings.go:1217
 msgid "当前不是 hot 模式，不能切回内嵌模板。"
 msgstr "Not in hot mode, cannot switch back to embedded templates."
 
-#: internal/handler/admin_settings.go:1219
+#: internal/handler/admin_settings.go:1223
 #, c-format
 msgid "切换回内嵌模板失败: %s"
 msgstr "Failed to switch back to embedded templates: %s"
 
-#: internal/handler/admin_settings.go:1231
+#: internal/handler/admin_settings.go:1235
 msgid "当前资源管理器不可用。"
 msgstr "Asset manager is unavailable."
 
-#: internal/handler/admin_settings.go:1237
+#: internal/handler/admin_settings.go:1241
 msgid "当前已经是 hot 模式，无需再次释放资源文件。"
 msgstr "Already in hot mode. No need to extract assets again."
 
-#: internal/handler/admin_settings.go:1249
+#: internal/handler/admin_settings.go:1253
 #, c-format
 msgid "读取嵌入资源失败: %s"
 msgstr "Failed to read embedded assets: %s"
 
-#: internal/handler/admin_settings.go:1255
+#: internal/handler/admin_settings.go:1259
 #, c-format
 msgid "释放资源文件失败: %s"
 msgstr "Failed to extract assets: %s"
 
-#: internal/handler/admin_settings.go:1268
+#: internal/handler/admin_settings.go:1272
 msgid "当前不是 hot 模式，不能切回内嵌资源。"
 msgstr "Not in hot mode, cannot switch back to embedded assets."
 
-#: internal/handler/admin_settings.go:1281
+#: internal/handler/admin_settings.go:1285
 msgid "当前已经是 hot 模式，无需再次释放翻译资源。"
 msgstr "Already in hot mode. No need to extract translations again."
 
-#: internal/handler/admin_settings.go:1289
+#: internal/handler/admin_settings.go:1293
 #, c-format
 msgid "读取内嵌翻译资源失败: %s"
 msgstr "Failed to read embedded translations: %s"
 
-#: internal/handler/admin_settings.go:1295
+#: internal/handler/admin_settings.go:1299
 #, c-format
 msgid "释放翻译资源失败: %s"
 msgstr "Failed to extract translations: %s"
 
-#: internal/handler/admin_settings.go:1303
-#: internal/handler/admin_settings.go:1330
+#: internal/handler/admin_settings.go:1307
+#: internal/handler/admin_settings.go:1334
 #, c-format
 msgid "重新加载翻译资源失败: %s"
 msgstr "Failed to reload translations: %s"
 
-#: internal/handler/admin_settings.go:1310
-#: internal/handler/admin_settings.go:1337
+#: internal/handler/admin_settings.go:1314
+#: internal/handler/admin_settings.go:1341
 #, c-format
 msgid "重新加载主题翻译资源失败: %s"
 msgstr "Failed to reload theme translations: %s"
 
-#: internal/handler/admin_settings.go:1323
+#: internal/handler/admin_settings.go:1327
 msgid "当前不是 hot 模式，不能切回内嵌翻译资源。"
 msgstr "Not in hot mode, cannot switch back to embedded translations."
 
-#: internal/handler/admin_settings.go:1370
+#: internal/handler/admin_settings.go:1374
 msgid "主题管理器未初始化。"
 msgstr "Theme manager is not initialized."
 
-#: internal/handler/admin_settings.go:1376
+#: internal/handler/admin_settings.go:1380
 #, c-format
 msgid "重载主题失败: %s"
 msgstr "Failed to reload theme: %s"
 
-#: internal/handler/admin_settings.go:1388
+#: internal/handler/admin_settings.go:1392
 msgid "插件管理器未初始化。"
 msgstr "Plugin manager is not initialized."
 
-#: internal/handler/admin_settings.go:1394
+#: internal/handler/admin_settings.go:1398
 #, c-format
 msgid "重载插件资源失败: %s"
 msgstr "Failed to reload plugin resources: %s"
 
-#: internal/handler/admin_settings.go:1400
+#: internal/handler/admin_settings.go:1404
 #, c-format
 msgid "重载插件翻译资源失败: %s"
 msgstr "Failed to reload plugin translation resources: %s"
@@ -3964,6 +3994,10 @@ msgstr "Theme options"
 #: internal/handler/admin_theme_options.go:75
 msgid "主题选项已保存"
 msgstr "Theme options saved"
+
+#: internal/handler/admin_timezone.go:17
+msgid "无效的时区，请填写 IANA 时区名称，例如 Asia/Shanghai。"
+msgstr "Invalid time zone. Enter an IANA name such as Asia/Shanghai."
 
 #: internal/handler/admin_upload.go:31
 msgid "未登录"
@@ -4334,36 +4368,36 @@ msgstr ""
 "View comment:\n"
 "%s\n"
 
-#: internal/handler/public.go:161
+#: internal/handler/public.go:162
 #, c-format
 msgid "搜索：%s"
 msgstr "Search: %s"
 
-#: internal/handler/public.go:162
+#: internal/handler/public.go:163
 #, c-format
 msgid "搜索「%s」"
 msgstr "Search “%s”"
 
-#: internal/handler/public.go:229 internal/theme/widgets.go:53
+#: internal/handler/public.go:230 internal/theme/widgets.go:53
 #: internal/theme/widgets.go:54
 msgid "归档"
 msgstr "Archive"
 
-#: internal/handler/public.go:290 internal/handler/public.go:291
+#: internal/handler/public.go:291 internal/handler/public.go:292
 #, c-format
 msgid "分类：%s"
 msgstr "Category: %s"
 
-#: internal/handler/public.go:310 internal/handler/public.go:311
+#: internal/handler/public.go:311 internal/handler/public.go:312
 #, c-format
 msgid "标签：%s"
 msgstr "Tag: %s"
 
-#: internal/handler/public.go:605
+#: internal/handler/public.go:607
 msgid "页面不存在"
 msgstr "Page not found"
 
-#: internal/handler/public.go:607
+#: internal/handler/public.go:609
 msgid "你访问的页面不存在或已被删除。"
 msgstr "The page you requested does not exist or has been removed."
 
@@ -4492,101 +4526,101 @@ msgstr "Type to filter…"
 msgid "没有匹配项"
 msgstr "No matches"
 
-#: internal/render/funcs.go:808
+#: internal/render/funcs.go:810
 msgid "评论已关闭"
 msgstr "Comments are closed"
 
-#: internal/render/funcs.go:899
+#: internal/render/funcs.go:911
 msgid "文章作者"
 msgstr "Post author"
 
-#: internal/render/funcs.go:901
+#: internal/render/funcs.go:913
 msgid "管理员"
 msgstr "Administrator"
 
-#: internal/render/funcs.go:903
+#: internal/render/funcs.go:915
 msgid "登录用户"
 msgstr "Signed-in user"
 
-#: internal/render/funcs.go:913
+#: internal/render/funcs.go:925
 msgid "回复时邮件通知"
 msgstr "Email notification on replies"
 
-#: internal/render/funcs.go:925
+#: internal/render/funcs.go:937
 msgid "评论审核中,当前仅自己可见"
 msgstr "Comment pending review; only you can see it right now"
 
-#: internal/render/funcs.go:938
+#: internal/render/funcs.go:950
 #, c-format
 msgid "回复 @%s"
 msgstr "Reply to @%s"
 
-#: internal/render/funcs.go:952
+#: internal/render/funcs.go:964
 msgid "回复"
 msgstr "Reply"
 
-#: internal/render/funcs.go:1035 internal/render/funcs.go:1127
+#: internal/render/funcs.go:1047 internal/render/funcs.go:1139
 msgid "上一页"
 msgstr "Previous page"
 
-#: internal/render/funcs.go:1041 internal/render/funcs.go:1133
+#: internal/render/funcs.go:1053 internal/render/funcs.go:1145
 msgid "下一页"
 msgstr "Next page"
 
-#: internal/render/funcs.go:1175
+#: internal/render/funcs.go:1187
 #, c-format
 msgid "以 <strong>%s</strong> 的身份发表评论，"
 msgstr "Commenting as <strong>%s</strong>, "
 
-#: internal/render/funcs.go:1185
+#: internal/render/funcs.go:1197
 msgid "登出"
 msgstr "Log out"
 
-#: internal/render/funcs.go:1216
+#: internal/render/funcs.go:1228
 msgid "昵称"
 msgstr "Name"
 
-#: internal/render/funcs.go:1220
+#: internal/render/funcs.go:1232
 msgid "昵称 *"
 msgstr "Name *"
 
-#: internal/render/funcs.go:1224
+#: internal/render/funcs.go:1236
 msgid "邮箱"
 msgstr "Email"
 
-#: internal/render/funcs.go:1228
+#: internal/render/funcs.go:1240
 msgid "邮箱 *(不公开)"
 msgstr "Email * (not public)"
 
-#: internal/render/funcs.go:1232
+#: internal/render/funcs.go:1244
 msgid "网站"
 msgstr "Website"
 
-#: internal/render/funcs.go:1236
+#: internal/render/funcs.go:1248
 msgid "网站(可选)"
 msgstr "Website (optional)"
 
-#: internal/render/funcs.go:1242
+#: internal/render/funcs.go:1254
 msgid "评论内容"
 msgstr "Comment content"
 
-#: internal/render/funcs.go:1244
+#: internal/render/funcs.go:1256
 msgid "说点什么吧…… *"
 msgstr "Say something... *"
 
-#: internal/render/funcs.go:1261
+#: internal/render/funcs.go:1273
 msgid "有回复时邮件通知我"
 msgstr "Notify me by email when there are replies"
 
-#: internal/render/funcs.go:1266
+#: internal/render/funcs.go:1278
 msgid "提交评论"
 msgstr "Submit comment"
 
-#: internal/render/funcs.go:1268
+#: internal/render/funcs.go:1280
 msgid "取消回复"
 msgstr "Cancel reply"
 
-#: internal/render/funcs.go:1271
+#: internal/render/funcs.go:1283
 msgid "评论提交后需经审核才会显示。"
 msgstr "Comments will be displayed after approval."
 

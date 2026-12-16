@@ -276,6 +276,7 @@ func cloneTemplateForRequest(tpl *template.Template, ctx *RequestContext) (*temp
 		tplFuncCommentsPagination: func(data any, midSize ...int) template.HTML { return commentsPagination(ctx, data, midSize...) },
 		tplFuncPostsPagination:    func(data any, midSize ...int) template.HTML { return postsPagination(ctx, data, midSize...) },
 	})
+	cloned.Funcs(TimeFuncMap(requestTimezone(ctx)))
 	return cloned, nil
 }
 

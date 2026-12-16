@@ -191,7 +191,7 @@ func (h *Admin) SavePost(c *gin.Context) {
 	now := time.Now()
 	if f.Status != model.StatusDraft {
 		// 解析发布时间，若为未来时间则设为定时发布
-		if pt, err := time.ParseInLocation("2006-01-02T15:04", f.PublishedAt, time.Local); err == nil && pt.After(now) {
+		if pt, err := time.ParseInLocation("2006-01-02T15:04", f.PublishedAt, h.st.Timezone(c)); err == nil && pt.After(now) {
 			f.Status = model.StatusScheduled
 		} else {
 			f.Status = model.StatusPublished
@@ -236,8 +236,8 @@ func (h *Admin) SavePost(c *gin.Context) {
 
 	// 发布时间：表单有值时使用表单值，否则保持 resolvePostForSave 的默认值
 	if f.PublishedAt != "" {
-		if pt, err := time.ParseInLocation("2006-01-02T15:04", f.PublishedAt, time.Local); err == nil {
-			p.PublishedAt = pt
+		if pt, err := time.ParseInLocation("2006-01-02T15:04", f.PublishedAt, h.st.Timezone(c)); err == nil {
+			p.PublishedAt = pt.UTC()
 		}
 	}
 
@@ -369,7 +369,7 @@ func (h *Admin) postEditError(c *gin.Context, errMsg string, f postForm, allCate
 		Status:        f.Status,
 		CommentStatus: f.CommentStatus,
 		MenuOrder:     f.MenuOrder,
-		PublishedAt:   parsePublishedAt(f.PublishedAt),
+		PublishedAt:   parsePublishedAt(f.PublishedAt, h.st.Timezone(c)),
 	}
 	data["IsEdit"] = f.ID > 0
 	c.HTML(http.StatusBadRequest, "admin_post_edit.gohtml", data)
@@ -522,7 +522,7 @@ func (h *Admin) resolvePostForPreview(c *gin.Context, f postForm, now time.Time)
 	p.CommentStatus = f.CommentStatus
 	p.MenuOrder = f.MenuOrder
 	p.ModifiedAt = now
-	if publishedAt := parsePublishedAt(f.PublishedAt); !publishedAt.IsZero() {
+	if publishedAt := parsePublishedAt(f.PublishedAt, h.st.Timezone(c)); !publishedAt.IsZero() {
 		p.PublishedAt = publishedAt
 	}
 	return p, nil
@@ -624,13 +624,13 @@ func selectedCats(ids []uint) map[uint]bool {
 	return out
 }
 
-func parsePublishedAt(s string) time.Time {
+func parsePublishedAt(s string, loc *time.Location) time.Time {
 	if s == "" {
 		return time.Time{}
 	}
-	t, err := time.ParseInLocation("2006-01-02T15:04", s, time.Local)
+	t, err := time.ParseInLocation("2006-01-02T15:04", s, loc)
 	if err != nil {
 		return time.Time{}
 	}
-	return t
+	return t.UTC()
 }

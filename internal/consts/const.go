@@ -6,6 +6,8 @@ const (
 	// 站点标题
 	SettingsSiteName        = "site_name"
 	SettingsSiteNameDefault = "我的博客"
+	// 站点时区（IANA 名称）
+	SettingsSiteTimezone = "site_timezone"
 	// 站点描述
 	SettingsSiteDesc = "site_description"
 	// 站点 Logo URL

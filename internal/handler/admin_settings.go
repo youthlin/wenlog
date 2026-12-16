@@ -138,6 +138,10 @@ func (h *Admin) settingsDataForSection(c *gin.Context, section string) gin.H {
 	data["SMTPPasswordValue"] = settings[consts.SettingsSMTPPassword]
 	data["SMTPFromValue"] = settings[consts.SettingsSMTPFrom]
 	data["SiteURLValue"] = settings[consts.SettingsSiteURL]
+	data["SiteTimezoneValue"] = h.st.Timezone(c).String()
+	if c.Query("message") == "timezone-saved" {
+		data["Notice"] = tr.T("时区设置已保存。")
+	}
 	data["MetricsAuthUsernameValue"] = "metrics"
 	data["MetricsAuthPasswordValue"] = h.ensureMetricsAuthPassword(c, settings[consts.SettingsMetricsAuthPassword])
 	data["SMTPConfigured"] = smtpConfigFromSettings(settings).Configured()

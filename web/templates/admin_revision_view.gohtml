@@ -10,7 +10,7 @@
 
 <p class="tip">
   {{.t.T "文章"}}：<strong>{{if .Post.Title}}{{.Post.Title}}{{else}}{{.t.T "（无标题）"}}{{end}}</strong>（ID: {{.Post.ID}}）
-  · {{.t.T "版本时间"}}：<time datetime="{{fmt_date_time .Revision.CreatedAt}}">{{fmt_date_time .Revision.CreatedAt}}</time>
+  · {{.t.T "版本时间"}}：<time datetime="{{fmt_date_time_iso .Revision.CreatedAt}}">{{fmt_date_time .Revision.CreatedAt}}</time>
 </p>
 
 <div class="cards settings-cards">

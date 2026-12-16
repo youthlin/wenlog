@@ -30,7 +30,7 @@
 	    {{$postTitle := index $.CommentPostTitles $postID}}
 	    {{$commentLink := index $.CommentLinks .ID}}
 	    {{$commentTimeText := fmt_date_time .CreatedAt}}
-	    {{$commentTime := printf "<time class=\"comment-date-time\" datetime=\"%s\">%s</time>" (escape_html $commentTimeText) (escape_html $commentTimeText)}}
+	    {{$commentTime := printf "<time class=\"comment-date-time\" datetime=\"%s\">%s</time>" (escape_html (fmt_date_time_iso .CreatedAt)) (escape_html $commentTimeText)}}
 	    {{$postAnchor := printf "《%s》" (escape_html $postTitle)}}
 	    {{- if $commentLink}}
 	    {{$postAnchor = printf "<a href=\"%s\" target=\"_blank\" rel=\"noreferrer\">《%s》</a>" (escape_html $commentLink) (escape_html $postTitle)}}

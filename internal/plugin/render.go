@@ -11,6 +11,7 @@ import (
 
 	gettext "github.com/youthlin/t"
 	"github.com/youthlin/wenlog/hook"
+	"github.com/youthlin/wenlog/internal/consts"
 	"github.com/youthlin/wenlog/internal/render"
 	"github.com/youthlin/wenlog/internal/script"
 )
@@ -97,6 +98,10 @@ func (m *Manager) renderWidgetByTemplate(ctx context.Context, p *Plugin, renderC
 			m.log.WarnContext(ctx, "解析插件组件模板失败", "plugin", p.ID, "widget", renderCtx.WidgetID, "path", path, "error", err)
 		}
 		return "", false
+	}
+	if m.store != nil {
+		name, _ := m.store.GetSetting(ctx, consts.SettingsSiteTimezone)
+		tpl.Funcs(render.TimeFuncMap(name))
 	}
 	tr := gettext.WithContext(ctx).D(p.PluginDomain())
 	data := map[string]any{

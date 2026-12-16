@@ -203,6 +203,19 @@
 <div class="settings-main">
   <div class="settings-stack">
     <section class="card settings-card">
+      <h3>{{.t.T "时区设置"}}</h3>
+      <form class="edit-form" method="post" action="/admin/settings/timezone">
+        {{template "csrf_field" .}}
+        <label>{{.t.T "站点时区"}}<input type="text" name="site_timezone" value="{{.SiteTimezoneValue}}" list="site-timezones" placeholder="Asia/Shanghai" required></label>
+        <datalist id="site-timezones">
+          <option value="Asia/Shanghai"></option><option value="UTC"></option><option value="Asia/Tokyo"></option><option value="Asia/Singapore"></option><option value="Europe/London"></option><option value="America/New_York"></option>
+        </datalist>
+        <p class="tip">{{.t.T "使用 IANA 时区名称。时间显示、发布时间输入和定时备份使用此时区；已有时间记录不变。默认 Asia/Shanghai。"}}</p>
+        <p><button type="submit" class="btn">{{.t.T "保存时区设置"}}</button></p>
+      </form>
+    </section>
+
+    <section class="card settings-card">
       <h3>{{.t.T "站点设置"}}</h3>
       <form class="edit-form" method="post" action="/admin/settings/site">
         {{template "csrf_field" .}}

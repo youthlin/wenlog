@@ -74,7 +74,8 @@
 | `avatar_url` | `func(string, string, int) string` | 头像 URL（参数：邮箱、默认头像类型、尺寸像素；size<=0 时使用默认 48px） |
 | `default_avatar_url` | `func(string, int) string` | 根据默认头像类型生成兜底头像 URL（参数：默认头像类型、尺寸像素；size<=0 时使用默认 48px） |
 | `fmt_date` | `func(time.Time) string` | 格式化日期 `2006-01-02` |
-| `fmt_date_time` | `func(time.Time) string` | 格式化日期时间 `2006-01-02 15:04` |
+| `fmt_date_time` | `func(time.Time) string` | 按站点时区格式化带秒、时区名称的日期时间 |
+| `fmt_date_time_iso` | `func(time.Time) string` | 站点时区的 RFC3339 时间，用于 HTML datetime 属性和 JS |
 | `fmt_date_time_local` | `func(time.Time) string` | 格式化为 HTML datetime-local 可用值 `2006-01-02T15:04` |
 | `fmt_file_size` | `func(int64) string` | 格式化文件大小 |
 | `year` | `func(time.Time) int` | 提取年份 |
@@ -535,3 +536,16 @@ func Register(api *hook.API) error {
   <a href="{{post_url .}}">{{post_title_text .}}</a>
 {{end}}
 ```
+
+## 站点时区
+
+管理员可在“设置 → 常规 → 时区设置”保存 IANA 时区名称，默认 `Asia/Shanghai`。已有数据库时间不改写；显示和 `datetime-local` 输入使用站点时区，定时备份也按该时区的每天指定时间运行。
+
+后台填写的发布时间统一转为 UTC 保存。归档年份和月份按当前站点时区统计，与显示日期保持一致。永久链接沿用存储时间的日期字段，原有 UTC 记录的链接日期不随显示时区变化。
+
+- `fmt_date`：站点时区的日期。
+- `fmt_date_time`：带秒和时区名称的可读时间，例如 `2026-12-16 11:19:19 (Asia/Shanghai)`。
+- `fmt_date_time_iso`：带 UTC 偏移的 RFC3339 时间，适合 `<time datetime="...">`、JS 时间解析。
+- `fmt_date_time_local`：站点时区的 `YYYY-MM-DDTHH:mm`，适合发布时间输入框。
+
+模板根数据 `.Timezone` 提供站点时区名称。以上显示转换不改变文章时间戳或既有永久链接。

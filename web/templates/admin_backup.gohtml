@@ -21,6 +21,7 @@
 
   <section class="card settings-card">
     <h3>{{.t.T "自动备份设置"}}</h3>
+    <p class="tip">{{.t.T "执行时间按 %s 时区计算。" .Timezone}}</p>
     <p class="tip">{{.t.T "系统会按这里的时间每天自动创建数据库备份。默认每天 03:00 执行，保留最近 10 个备份。"}}</p>
     <form class="edit-form" method="post" action="/admin/backup/settings">
       {{template "csrf_field" .}}
@@ -67,7 +68,7 @@
       <tr>
         <td data-label="{{$.t.T "文件名"}}">{{.Name}}</td>
         <td data-label="{{$.t.T "大小"}}">{{.Size | fmt_file_size}}</td>
-        <td data-label="{{$.t.T "时间"}}">{{.ModTime.Format "2006-01-02 15:04:05"}}</td>
+        <td data-label="{{$.t.T "时间"}}">{{fmt_date_time .ModTime}}</td>
         <td class="actions backup-actions-cell" data-label="{{$.t.T "操作"}}">
           <form class="inline" method="post" action="/admin/backup/restore" onsubmit="return confirm('{{$.t.T "确定要从该备份恢复吗？当前数据将被覆盖。"}}')">
             {{template "csrf_field" $}}

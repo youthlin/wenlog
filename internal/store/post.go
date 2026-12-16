@@ -479,7 +479,7 @@ func (s *Store) SwapMenuOrder(ctx context.Context, id1, id2 uint) error {
 // PublishScheduled 将已到发布时间的定时文章改为已发布状态，返回受影响行数。
 func (s *Store) PublishScheduled(ctx context.Context) (int64, error) {
 	result := s.DB(ctx).Model(&model.Post{}).
-		Where("status = ? AND published_at <= ?", model.StatusScheduled, time.Now()).
+		Where("status = ? AND julianday(published_at) <= julianday(?)", model.StatusScheduled, time.Now().UTC()).
 		Update("status", model.StatusPublished)
 	if result.Error != nil {
 		return 0, result.Error

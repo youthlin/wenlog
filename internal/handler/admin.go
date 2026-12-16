@@ -25,6 +25,7 @@ import (
 	renderx "github.com/youthlin/wenlog/internal/render"
 	"github.com/youthlin/wenlog/internal/store"
 	"github.com/youthlin/wenlog/internal/theme"
+	"github.com/youthlin/wenlog/internal/timezone"
 	"github.com/youthlin/wenlog/internal/util"
 	"github.com/youthlin/wenlog/internal/version"
 )
@@ -80,7 +81,7 @@ func (h *Admin) Store() *store.Store { return h.st }
 func (h *Admin) base(c *gin.Context, title string) gin.H {
 	currentPostPermalink := syncPostPermalink(c, h.st)
 	// 批量查询设置，避免多次 GetSetting
-	settings, err := h.st.GetSettings(c, consts.SettingsSiteName, consts.SettingsDefaultAvatar, consts.SettingsShowSQLDetails)
+	settings, err := h.st.GetSettings(c, consts.SettingsSiteName, consts.SettingsDefaultAvatar, consts.SettingsShowSQLDetails, consts.SettingsSiteTimezone)
 	if err != nil && h.log != nil {
 		h.log.ErrorContext(c, "get settings", "error", err)
 	}
@@ -92,6 +93,7 @@ func (h *Admin) base(c *gin.Context, title string) gin.H {
 	siteName := util.FirstNonEmptyOr(consts.SettingsSiteNameDefault, v)
 	data := gin.H{
 		"SiteName":             siteName,
+		"Timezone":             timezone.Location(settings[consts.SettingsSiteTimezone]).String(),
 		"Title":                title,
 		"DefaultAvatar":        util.NormalizeDefaultAvatar(defaultAvatar),
 		"PendingCount":         pendingCount,

@@ -8,8 +8,10 @@ import (
 	"time"
 
 	"github.com/cockroachdb/errors"
+	"github.com/youthlin/wenlog/internal/consts"
 	"github.com/youthlin/wenlog/internal/model"
 	"github.com/youthlin/wenlog/internal/permalink"
+	"github.com/youthlin/wenlog/internal/timezone"
 	"gorm.io/gorm"
 )
 
@@ -204,11 +206,13 @@ func (l *DataLoader) buildArchiveMonths() {
 		Month int
 	}
 	counts := map[ym]int64{}
+	loc := timezone.Location(l.GetSetting(consts.SettingsSiteTimezone))
 	for _, p := range l.Posts {
 		if p.PostType != model.PostTypePost {
 			continue
 		}
-		key := ym{Year: p.PublishedAt.Year(), Month: int(p.PublishedAt.Month())}
+		publishedAt := p.PublishedAt.In(loc)
+		key := ym{Year: publishedAt.Year(), Month: int(publishedAt.Month())}
 		counts[key]++
 	}
 	result := make([]ArchiveMonth, 0, len(counts))

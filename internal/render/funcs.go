@@ -17,6 +17,7 @@ import (
 	"github.com/youthlin/wenlog/internal/model"
 	"github.com/youthlin/wenlog/internal/permalink"
 	"github.com/youthlin/wenlog/internal/store"
+	"github.com/youthlin/wenlog/internal/timezone"
 	"github.com/youthlin/wenlog/internal/util"
 	"github.com/youthlin/wenlog/internal/wxr"
 )
@@ -927,7 +928,7 @@ func writeDefaultCommentItem(out *strings.Builder, ctx *RequestContext,
 	// time
 	util.WriteString(out, `<time>`)
 	if !createdAt.IsZero() {
-		util.WriteString(out, html.EscapeString(createdAt.Format("2006-01-02 15:04")))
+		util.WriteString(out, html.EscapeString(timezone.Display(createdAt, timezone.Location(requestTimezone(ctx)))))
 	}
 	util.WriteString(out, `</time>`)
 	// pending badge

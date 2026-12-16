@@ -22,6 +22,7 @@ import (
 	"github.com/youthlin/wenlog/internal/render"
 	"github.com/youthlin/wenlog/internal/store"
 	"github.com/youthlin/wenlog/internal/theme"
+	"github.com/youthlin/wenlog/internal/timezone"
 	"github.com/youthlin/wenlog/internal/util"
 )
 
@@ -251,6 +252,7 @@ func (h *Public) specialPageFromLoader(loader *store.DataLoader, slug, fallbackT
 
 func (h *Public) renderArchive(c *gin.Context, p *model.Post, loader *store.DataLoader) {
 	posts := loader.AllPostsForArchive()
+	loc := timezone.Location(loader.GetSetting(consts.SettingsSiteTimezone))
 	// 按年份分组(已按发布时间倒序)。
 	type group struct {
 		Year  int
@@ -259,7 +261,7 @@ func (h *Public) renderArchive(c *gin.Context, p *model.Post, loader *store.Data
 	var groups []group
 	idx := map[int]int{}
 	for _, post := range posts {
-		y := post.PublishedAt.Year()
+		y := post.PublishedAt.In(loc).Year()
 		if i, ok := idx[y]; ok {
 			groups[i].Posts = append(groups[i].Posts, post)
 		} else {
@@ -413,7 +415,8 @@ func (h *Public) base(c *gin.Context, title, desc string, s publicSettings, load
 		"CanonicalURL":     requestBaseURL(c) + c.Request.URL.String(),
 		"Menu":             menu,
 		"Menus":            menus,
-		"CurrentYear":      time.Now().Year(),
+		"Timezone":         timezone.Location(loader.GetSetting(consts.SettingsSiteTimezone)).String(),
+		"CurrentYear":      time.Now().In(timezone.Location(loader.GetSetting(consts.SettingsSiteTimezone))).Year(),
 		"CurrentUserID":    uid,
 		"CurrentUser":      currentUser,
 		"DefaultAvatar":    s.DefaultAvatar,

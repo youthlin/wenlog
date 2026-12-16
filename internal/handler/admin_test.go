@@ -290,7 +290,7 @@ func TestPreviewUsesUnsavedFieldsAndExistingPostContext(t *testing.T) {
 	if !strings.Contains(w.Body.String(), `<style data-wenlog-post-css>.preview { color: red; }</style>`) {
 		t.Fatalf("Preview body=%q, want custom CSS style block", w.Body.String())
 	}
-	wantPublishedAt := time.Date(2026, 8, 23, 10, 30, 0, 0, time.Local)
+	wantPublishedAt := time.Date(2026, 8, 23, 10, 30, 0, 0, st.Timezone(context.Background()))
 	if got.ID != post.ID || got.Title != "Preview title" || got.Slug != "preview-slug" || got.Excerpt != "Preview excerpt" || got.CustomCSS != ".preview { color: red; }" || got.Status != model.StatusDraft || got.PostType != model.PostTypePost {
 		t.Fatalf("post.footer_html preview payload = %+v", got)
 	}
